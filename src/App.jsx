@@ -25,7 +25,14 @@ function Header() {
           <Link to="/home">Home</Link>
           <Link className="timetable-link" to="/app">Train timetable</Link>
           <Link to="/blocked-pairs">Blocked pairs</Link>
-          <Link className="nav-cta" to="/community">Join the community</Link>
+          <a
+            className="nav-cta"
+            href="https://play.google.com/store/apps/details?id=tech.trainseatchecker"
+            target="_blank"
+            rel="noreferrer"
+          >
+            Get the app
+          </a>
         </nav>
       </div>
     </header>

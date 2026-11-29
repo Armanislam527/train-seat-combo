@@ -1,42 +1,42 @@
 import { usePageMeta } from "./usePageMeta.js";
+import playStoreBadge from "../assets/google-play-badge-logo-svgrepo-com.svg";
+
+const PLAY_STORE_URL =
+  "https://play.google.com/store/apps/details?id=tech.trainseatchecker";
 
 export default function CommunityPage() {
   usePageMeta(
-    "Join the Seat Combo Community",
-    "Join the Seat Combo community to test the Bangladesh train timetable app, share feedback, and help improve the application.",
+    "Get the Seat Combo App — Google Play",
+    "Download the Seat Combo app from Google Play to search Bangladesh train timetables, check seat pairs, and track train seats on the go.",
   );
   return (
     <main className="wrap community-page">
       <section className="community-card" aria-labelledby="community-title">
-        <p className="eyebrow">Help make Seat Combo better</p>
+        <p className="eyebrow">Get the full experience</p>
         <h1 id="community-title" className="app-title">
-          Join the community
+          Download the app
           <br />
-          <span>to test the application.</span>
+          <span>for the best Seat Combo experience.</span>
         </h1>
         <p className="section-intro">
-          Connect with other people who want to try Seat Combo, share feedback,
-          and help us improve the app.
+          Install Seat Combo from Google Play to search Bangladesh train
+          timetables, check ticketable seat pairs, and track your seat on the
+          go. Join our community to share feedback and help us improve the app.
         </p>
         <a
-          className="button community-button"
-          href="https://groups.google.com/g/trainseatchecker"
+          className="community-button"
+          href={PLAY_STORE_URL}
           target="_blank"
           rel="noreferrer"
         >
-          Join the Google Group
-          <svg viewBox="0 0 24 24" fill="none" aria-hidden="true">
-            <path
-              d="M7 17 17 7M7 7h10v10"
-              stroke="currentColor"
-              strokeWidth="1.8"
-              strokeLinecap="round"
-              strokeLinejoin="round"
-            />
-          </svg>
+          <img
+            className="play-badge"
+            src={playStoreBadge}
+            alt="Get it on Google Play"
+          />
         </a>
         <p className="community-email">
-          Group email:{" "}
+          Community email:{" "}
           <a href="mailto:trainseatchecker@googlegroups.com">
             trainseatchecker@googlegroups.com
           </a>

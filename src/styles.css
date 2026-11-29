@@ -703,6 +703,18 @@ h2 {
 
 .community-button {
   margin-top: 28px;
+  display: inline-flex;
+}
+
+.play-badge {
+  height: 58px;
+  width: auto;
+  border-radius: 10px;
+  transition: transform .2s;
+}
+
+.community-button:hover .play-badge {
+  transform: translateY(-2px);
 }
 
 .community-email {
