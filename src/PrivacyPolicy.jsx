@@ -1,11 +1,11 @@
 import { usePageMeta } from "./usePageMeta.js";
 
 export default function PrivacyPolicy() {
-  usePageMeta("Privacy Policy — Seat Combo");
+  usePageMeta("Privacy Policy — Train Seat Checker");
   return (
     <main className="wrap policy-page">
       <header className="policy-heading">
-        <p className="eyebrow">Seat Combo</p>
+        <p className="eyebrow">Train Seat Checker</p>
         <h1 className="app-title">Privacy Policy</h1>
         <p className="section-intro">Last updated: November 11, 2026</p>
       </header>

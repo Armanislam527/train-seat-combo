@@ -1,11 +1,11 @@
 import { usePageMeta } from "./usePageMeta.js";
 
 export default function TermsOfService() {
-  usePageMeta("Terms of Service — Seat Combo");
+  usePageMeta("Terms of Service — Train Seat Checker");
   return (
     <main className="wrap policy-page">
       <header className="policy-heading">
-        <p className="eyebrow">Seat Combo</p>
+        <p className="eyebrow">Train Seat Checker</p>
         <h1 className="app-title">Terms of Service</h1>
         <p className="section-intro">Last updated: November 12, 2026</p>
       </header>

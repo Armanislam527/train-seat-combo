@@ -17,12 +17,12 @@ function Header() {
   return (
     <header className="site-header">
       <div className="wrap topbar">
-        <Link className="brand" to="/home" aria-label="Seat Combo home">
+        <Link className="brand" to="/" aria-label="Train Seat Checker home">
           <BrandMark />
-          Seat Combo
+          Train Seat Checker
         </Link>
         <nav className="nav" aria-label="Main navigation">
-          <Link to="/home">Home</Link>
+          <Link to="/">Home</Link>
           <Link className="timetable-link" to="/app">Train timetable</Link>
           <Link to="/blocked-pairs">Blocked pairs</Link>
           <a
@@ -43,16 +43,56 @@ function Footer() {
   return (
     <footer className="footer">
       <div className="wrap footer-inner">
-        <Link className="brand" to="/home">
+        <Link className="brand" to="/">
           <BrandMark />
-          Seat Combo
+          Train Seat Checker
         </Link>
-        <Link className="footer-link" to="/terms-of-service">
-          Terms of Service
-        </Link>
-        <Link className="footer-link" to="/privacy-policy">
-          Privacy Policy
-        </Link>
+        <div className="footer-links">
+          <Link className="footer-link" to="/terms-of-service">
+            Terms of Service
+          </Link>
+          <Link className="footer-link" to="/privacy-policy">
+            Privacy Policy
+          </Link>
+          <a
+            className="footer-link"
+            href="mailto:trainseatchecker.tech@gmail.com"
+          >
+            Contact
+          </a>
+          <div className="social-links" aria-label="Social media">
+            <a
+              href="https://www.facebook.com/profile.php?id=61596487109406"
+              target="_blank"
+              rel="noreferrer"
+              aria-label="Facebook"
+            >
+              <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+                <path d="M24 12.073c0-6.627-5.373-12-12-12s-12 5.373-12 12c0 5.99 4.388 10.954 10.125 11.854v-8.385H7.078v-3.47h3.047V9.43c0-3.007 1.792-4.669 4.533-4.669 1.312 0 2.686.235 2.686.235v2.953H15.83c-1.491 0-1.956.925-1.956 1.874v2.25h3.328l-.532 3.47h-2.796v8.385C19.612 23.027 24 18.062 24 12.073z" />
+              </svg>
+            </a>
+            <a
+              href="https://www.youtube.com/@TrainseatChecker"
+              target="_blank"
+              rel="noreferrer"
+              aria-label="YouTube"
+            >
+              <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+                <path d="M23.498 6.186a3.016 3.016 0 0 0-2.122-2.136C19.505 3.545 12 3.545 12 3.545s-7.505 0-9.377.505A3.017 3.017 0 0 0 .502 6.186C0 8.07 0 12 0 12s0 3.93.502 5.814a3.016 3.016 0 0 0 2.122 2.136c1.871.505 9.376.505 9.376.505s7.505 0 9.377-.505a3.015 3.015 0 0 0 2.122-2.136C24 15.93 24 12 24 12s0-3.93-.502-5.814zM9.545 15.568V8.432L15.818 12l-6.273 3.568z" />
+              </svg>
+            </a>
+            <a
+              href="https://www.linkedin.com/company/144169809/"
+              target="_blank"
+              rel="noreferrer"
+              aria-label="LinkedIn"
+            >
+              <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+                <path d="M20.447 20.452h-3.554v-5.569c0-1.328-.027-3.037-1.852-3.037-1.853 0-2.136 1.445-2.136 2.939v5.667H9.351V9h3.414v1.561h.046c.477-.9 1.637-1.85 3.37-1.85 3.601 0 4.267 2.37 4.267 5.455v6.286zM5.337 7.433c-1.144 0-2.063-.926-2.063-2.065 0-1.138.92-2.063 2.063-2.063 1.14 0 2.064.925 2.064 2.063 0 1.139-.925 2.065-2.064 2.065zm1.782 13.019H3.555V9h3.564v11.452zM22.225 0H1.771C.792 0 0 .774 0 1.729v20.542C0 23.227.792 24 1.771 24h20.451C23.2 24 24 23.227 24 22.271V1.729C24 .774 23.2 0 22.222 0h.003z" />
+              </svg>
+            </a>
+          </div>
+        </div>
         <span>Made for Bangladesh rail journeys.</span>
       </div>
     </footer>
@@ -71,8 +111,8 @@ function PageLayout({ children }) {
 
 function LandingPage() {
   usePageMeta(
-    "Seat Combo — Bangladesh Train Timetable & Seat Pair Checker",
-    "Plan your journey with Seat Combo — the train seat checker and train ticket finder for Bangladesh Railway. Search train timetables, track train seats, and find ticketable seat pairs.",
+    "Train Seat Checker — Bangladesh Train Timetable & Seat Finder",
+    "Plan your journey with Train Seat Checker — the train seat checker and train ticket finder for Bangladesh Railway. Search train timetables, track train seats, and find ticketable seat pairs.",
   );
   return (
     <PageLayout>
@@ -86,9 +126,9 @@ function LandingPage() {
               <span>One simple journey.</span>
             </h1>
             <p className="hero-copy">
-              Seat Combo is a train seat checker and train ticket finder for
-              Bangladesh Railway. Find your train, track train seats, and
-              discover ticketable seat pairs — making your journey easier.
+              Your train seat checker and ticket finder for Bangladesh
+              Railway. Find your train, track train seats, and discover
+              ticketable seat pairs — making your journey easier.
             </p>
             <div className="hero-actions">
               <Link className="button" to="/app">
@@ -128,7 +168,7 @@ function LandingPage() {
 
           <div
             className="showcase"
-            aria-label="Preview of the Seat Combo mobile app"
+            aria-label="Preview of the Train Seat Checker mobile app"
           >
             <div className="floating-tag tag-one">
               <span aria-hidden="true">↗</span>
@@ -146,7 +186,7 @@ function LandingPage() {
                 <div className="app-heading">
                   <BrandMark />
                   <div>
-                    <strong>Seat Combo</strong>
+                    <strong>Train Seat Checker</strong>
                     <small>Bangladesh rail, made clearer</small>
                   </div>
                 </div>
@@ -294,7 +334,7 @@ function LandingPage() {
 
 function AppPage() {
   usePageMeta(
-    "Bangladesh Train Timetable & Schedule — Seat Combo",
+    "Bangladesh Train Timetable & Schedule — Train Seat Checker",
     "Train seat checker and train ticket finder for Bangladesh Railway. Search the Bangladesh train list, view train schedules and stop-by-stop timings, and track your seat with real-time train seat tracking.",
   );
   return (
@@ -316,7 +356,7 @@ function AppPage() {
 
 function BlockedPairsPage() {
   usePageMeta(
-    "Blocked Train Seat Pairs — Seat Combo",
+    "Blocked Train Seat Pairs — Train Seat Checker",
     "Browse Bangladesh train station pairs reported as having no seat allocation, shared by train and seat type.",
   );
   return (
@@ -339,8 +379,8 @@ function BlockedPairsPage() {
 export default function App() {
   return (
     <Routes>
-      <Route path="/" element={<Navigate to="/home" replace />} />
-      <Route path="/home" element={<LandingPage />} />
+      <Route path="/" element={<LandingPage />} />
+      <Route path="/home" element={<Navigate to="/" replace />} />
       <Route path="/app" element={<AppPage />} />
       <Route path="/blocked-pairs" element={<BlockedPairsPage />} />
       <Route
@@ -367,7 +407,7 @@ export default function App() {
           </PageLayout>
         }
       />
-      <Route path="*" element={<Navigate to="/home" replace />} />
+      <Route path="*" element={<Navigate to="/" replace />} />
     </Routes>
   );
 }
